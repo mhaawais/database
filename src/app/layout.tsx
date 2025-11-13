@@ -24,11 +24,18 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
+    // <html lang="en">
+    //   <body
+    //     className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+    //   >
+    //     {children}
+    //   </body>
+    // </html>
     <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
-        {children}
+      <body className="min-h-screen bg-[radial-gradient(60rem_60rem_at_20%_-10%,#e5e7eb_10%,transparent),radial-gradient(60rem_60rem_at_90%_10%,#f5f5f5_10%,transparent)]">
+        <div className="container mx-auto container-1200 px-4 py-8">
+          {children}
+        </div>
       </body>
     </html>
   );
